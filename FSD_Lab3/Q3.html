@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <style>
+        .ps1 {
+            position:static;
+            margin-bottom: 15px;
+        }
+        .ps2 {
+            position:absolute;
+            width: 40%;
+            right: 0;
+            top: 0;
+        }
+        .img {
+            float: left;
+            margin-right: 15px;
+            width: 300px;
+        }
+        .col {
+            position:relative;
+            width: 90%;
+            margin-top: 60px;
+        }
+        .header {
+            position: sticky;
+            top: 0;
+            background-color: cadetblue;
+            z-index: 1000;
+        }
+        .rel-con {
+            position:relative;
+            padding: 20%;
+        }
+        .sidebar {
+            position:absolute;
+            left: 0;
+            top: 0;
+            width: 200px;
+        }
+        .content {
+            margin-left: 220px;
+        }
+    </style>
+    </head>
+
+    <body>
+        <h2 class="header">Task - 2</h2>
+        <div class = "col">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr7Q2-iOUXeta4efD3d8FAPLTOfSN1lKRhOGJInoa6mA&s=10" alt="Sample Image" class="img">
+            <p>This text wraps around the floated image. The float 
+                property allows the image to sit on the left while the 
+                paragraph flows beside it.</p>
+        </div>
+        <div class = "ps1">
+            <h3>Descriptive paragraph</h3>
+            <p>The beach was quiet in the early morning. Soft waves 
+                rolled onto the golden sand, while the cool breeze 
+                carried the fresh smell of saltwater.</p>
+        </div>
+        <div class = "ps1" style="position: relative; ">
+            <h3>Persuasive paragraph</h3>
+            <p>Students should be allowed to use technology in the 
+                classroom. Educational websites, videos, and applications 
+                can make difficult subjects easier to understand.</p>
+        </div>
+        <hr>
+        <div class = "rel-con">
+            <div class ="ps2">
+                <h3>Narrative paragraph</h3>
+                <p>Last Saturday, I woke up early to prepare for my school 
+                    competition. I practiced my speech several times and 
+                    checked that I had all my materials.</p>
+            </div>
+            <p>Regular exercise is important for maintaining good health. 
+                Activities such as walking, swimming, and cycling 
+                strengthen the heart and improve physical fitness.</p>
+        </div>
+        <hr>
+        <div class="rel-con">
+            <div class ="sidebar">
+                <h3>Narrative paragraph</h3>
+                <p>Last Saturday, I woke up early to prepare for my school 
+                    competition. I practiced my speech several times and 
+                    checked that I had all my materials.</p>
+            </div>
+            <div class ="content">
+                <h3>Narrative paragraph</h3>
+                <p>Last Saturday, I woke up early to prepare for my school 
+                    competition. I practiced my speech several times and 
+                    checked that I had all my materials.</p>
+            </div>
+        </div>    
+    </body>
+</html>
