@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>CSS transitions and animations</title>
+        <style>
+            body {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+                gap: 40px;
+                margin: 0;
+            }
+            .btn {
+                background-color: chocolate;
+                color: white;
+                border: none;
+                padding: 14px 28px;
+                font-size: 16px;
+                border-radius: 6px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+            .btn:hover {
+                background-color: cornflowerblue;
+            }
+            @keyframes rotate {
+                from {
+                    transform: rotate(0deg);
+                }
+                to {
+                    transform: rotate(360deg);
+                }
+            }
+            .spinner {
+                width: 150px;
+                height: 150px;
+                animation: rotate 2s linear infinite;
+            }
+        </style>
+    </head>
+    <body>
+        <button class="btn">Hover Over Me</button>
+        <div class = "spinner">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlAhnaGlROojbetbcyfAEIvTEz3yl_iPSfx-wMdeHWkQ&s=10" alt="Spinning logo" width="80">
+        </div>
+    </body>
+</html>
