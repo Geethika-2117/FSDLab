@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Floats, Flexbox, Grid + Flexbox</title>
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color: white;
+                color: #333;
+            }
+            header {
+                background-color: #1e293b;
+                color: white;
+                text-align: center;
+                padding: 25px 15px;
+            }
+            header h1 {
+                margin: 0 0 5px;
+            }
+            header p {
+                margin: 0;
+                color: #cbd5e1;
+            }
+            /* Label bar for Option B */
+            .nav-label {
+                background-color: #e2e8f0;
+                color: #1e293b;
+                text-align: center;
+                font-weight: bold;
+                font-size: 14px;
+                padding: 6px;
+                margin: 0;
+            }
+            /* Option B: Responsive Flexbox Navigation */
+            nav {
+                background-color: #334155;
+            }
+            nav ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: space-evenly;
+            }
+            nav ul li a {
+                display: block;
+                color: white;
+                text-decoration: none;
+                padding: 15px 20px;
+                text-align: center;
+            }
+            nav ul li a:hover {
+                background-color: #0284c7;
+            }
+            .page-wrapper {
+                width: 90%;
+                max-width: 1100px;
+                margin: 25px auto;
+            }
+            .section-title {
+                border-bottom: 2px solid #e2e8f0;
+                padding-bottom: 8px;
+                margin-bottom: 20px;
+                color: #1e293b;
+            }
+            /* Option A: Two-Column Blog Layout (Floats) */
+            .blog-container {
+                margin-bottom: 40px;
+            }
+            .blog-container::after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+            .content {
+                float: left;
+                width: 68%;
+                background: #f8fafc;
+                padding: 20px;
+                border-radius: 6px;
+                border: 1px solid #e2e8f0;
+            }
+            .sidebar {
+                float: right;
+                width: 29%;
+                background: #f8fafc;
+                padding: 20px;
+                border-radius: 6px;
+                border: 1px solid #e2e8f0;
+            }
+            /* Option C: Photo Gallery (Grid + Flexbox) */
+            .gallery-section {
+                clear: both;
+            }
+            .gallery {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                gap: 20px;
+            }
+            .card {
+                background: #f8fafc;
+                border-radius: 8px;
+                overflow: hidden;
+                border: 1px solid #e2e8f0;
+            }
+            .card img {
+                width: 100%;
+                height: 180px;
+                object-fit: cover;
+                display: block;
+            }
+            .caption {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 12px 16px;
+            }
+            .caption h4 {
+                margin: 0;
+            }
+            .caption span {
+                font-size: 14px;
+                color: #64748b;
+            }
+            footer {
+                clear: both;
+                background-color: #1e293b;
+                color: white;
+                text-align: center;
+                padding: 16px;
+                margin-top: 40px;
+            }
+            @media (max-width: 600px) {
+                nav ul {
+                    flex-direction: column;
+                }
+                .content,
+                .sidebar {
+                    float: none;
+                    width: 100%;
+                    margin-bottom: 15px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Lab 6: Modern CSS Layouts</h1>
+            <p>Combining Floats, Flexbox, and CSS Grid</p>
+        </header>
+
+        <p class="nav-label">Option B: Responsive Navigation Bar (Flexbox)</p>
+        <nav>
+            <ul>
+                <li><a href="#blog">Blog (Floats)</a></li>
+                <li><a href="#gallery">Gallery (Grid &amp; Flex)</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-wrapper">
+            <h2 id="blog" class="section-title">Option A: Blog Layout (Floats)</h2>
+            <div class="blog-container">
+                <main class="content">
+                    <h3>Understanding CSS Floats</h3>
+                    <p>The CSS <code>float</code> property places elements to the left or right inside a container, allowing multi-column layouts to be created.</p>
+                    <p>Using a clearfix (<code>::after</code> with <code>clear: both</code>) ensures the parent container wraps properly around floated child elements.</p>
+                </main>
+                <aside class="sidebar">
+                    <h3>Sidebar</h3>
+                    <p>Quick links and author notes floated to the right column.</p>
+                    <ul>
+                        <li>Floats &amp; Clearfix</li>
+                        <li>Flexbox Alignment</li>
+                        <li>CSS Grid Tracks</li>
+                    </ul>
+                </aside>
+            </div>
+
+            <h2 id="gallery" class="section-title">Option C: Photo Gallery (CSS Grid + Flexbox)</h2>
+            <section class="gallery-section">
+                <div class="gallery">
+                    <div class="card">
+                        <img src="https://picsum.photos/id/1018/400/300" alt="Mountains">
+                        <div class="caption">
+                            <h4>Mountain Valley</h4>
+                            <span>2026</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://picsum.photos/id/1015/400/300" alt="River">
+                        <div class="caption">
+                            <h4>River Canyon</h4>
+                            <span>2026</span>
+                        </div>
